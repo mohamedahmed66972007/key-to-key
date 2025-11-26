@@ -1,0 +1,16 @@
+{
+"manifest_version": 3,
+"name": "Advanced Key Mapper",
+"version": "2.0",
+"description": "Create templates that remap keys, support all keyboard keys, and disable on selected sites.",
+"permissions": ["storage", "scripting", "activeTab"],
+"background": { "service_worker": "background.js" },
+"action": { "default_popup": "popup.html" },
+"content_scripts": [
+{
+"matches": ["<all_urls>"],
+"js": ["content.js"],
+"run_at": "document_start"
+}
+]
+}

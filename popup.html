@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Advanced Key Mapper</title>
+<style>
+body { font-family: Arial; padding: 10px; }
+.pair { margin-bottom: 6px; }
+.site { margin-bottom: 5px; }
+input { margin: 3px; }
+</style>
+</head>
+<body>
+<h2>Create Template</h2>
+<input id="templateName" placeholder="Template name" />
+<div id="pairs"></div>
+<button id="add">Add Mapping</button>
+<button id="save">Save Template</button>
+
+
+<h2>Active Template</h2>
+<select id="activeTemplate"></select>
+<button id="apply">Apply</button>
+
+
+<h2>Excluded Sites</h2>
+<div id="sites"></div>
+<button id="addSite">Add Site</button>
+<button id="saveSites">Save Sites</button>
+
+
+<script src="popup.js"></script>
+</body>
+</html>
